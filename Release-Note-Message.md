@@ -1,23 +1,23 @@
-# Upgrade Steps
+__Upgrade Steps__
 - [ACTION REQUIRED]
 -
 
-# Breaking Changes
+__Breaking Changes__
 - 
 - 
 
-# New Features
+__New Features__
 -
 -
 
-# Bug Fixes
+__Bug Fixes__
 -
 -
 
-# Improvements
+__Improvements__
 -
 -
 
-# Other Changes
+__Other Changes__
 -
 -
