@@ -68,6 +68,6 @@ Entschlüsseln der Datenbank
 Wichtig: Verschlüsseln Sie nur einmal die Datenbank und erstellen Sie gegelmäßig Backups der Datenbank und des Halite.Keys. Ohne diesen können Sie die Datenbank nicht mehr lesen.
 
 ## 9. Server Hardening
-Es liegt im Ermessen des Betreibers, den Server gegen Hackenangriffe zu schützen.
+Es liegt im Ermessen des Betreibers, den Server gegen Hackerangriffe zu schützen.
 
 Nutzen Sie Server in einer private Cloud zu betreiben und die Angriffsvektoren so gering wie möglich zu halten. Setzten Sie eine Server Firewall und einen nginx Load Ballancer für eine bessere Verfügbarkeit ein. Installieren Sie auditd auf den Servern um mögliche Konfigurationsänderungen festhalten zu können. Nutzen Sie Fail2Ban für einen kontrollierteren SSH Zugriff auf den Servern Konfigurieren Sie ssh Key basierten SSH Zugriff
