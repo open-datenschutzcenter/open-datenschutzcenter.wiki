@@ -15,6 +15,8 @@ Legen Sie eine leere SQL Datenbank an.
 ## 3. .env.local anlegen
 Erstellen Sie eine leere .env.local Datei im Root Verzeichnis von ODC und kopieren Sie den Text mit Ihren Anpassungen in das Dokument.
 
+[Zum Beispiel der .env.local](https://github.com/H2-invent/open-datenschutzcenter/wiki/.ENV.LOCAL-Setup#mindesangaben-in-der-envlocal)
+
 ## 4. Vendor Dateien mit dem Composer installieren
 Im nächsten Schritt müssen Sie alle Vendor Dateien über den composer installieren
 
