@@ -46,22 +46,22 @@ Nach dem das Default Team angelegt ist, müssen noch alle möglichen Status, Sta
 
 Default Werte für die TOMs und die Auditfragen
 
-**AuditTomZiele**
-**AuditTomStatus**
+* **AuditTomZiele**
+* **AuditTomStatus**
 
 
 Default Werte für die Datenweitergabe und Auftragsverarbeitung
 
-**DatenweitergabeGrundlagen**
-**DatenweitergabeStand**
+* **DatenweitergabeGrundlagen**
+* **DatenweitergabeStand**
 
 
 Default Werte für das Verzeichnis für Verarbeitungstätigkeiten
 
-**VVTGrundlagen**
-**VVTPersonen**
-**VVTRisiken**
-**VVTStatus**
+* **VVTGrundlagen**
+* **VVTPersonen**
+* **VVTRisiken**
+* **VVTStatus**
 
 ## 8. Datenbank verschlüsseln
 ODC nutzt einen Halite Key für die Verschlüsselung der Datenbank. Starten Sie die erste Verschlüsselung der Datenbank über die Konsole. Die Datenbank kann mit Hilfe des Halite Keys wieder entschlüsselt werden.
