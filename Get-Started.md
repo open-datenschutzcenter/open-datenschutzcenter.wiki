@@ -37,8 +37,9 @@ php bin/console doctrine:schema:update --force
 ## 6. Default User anlegen
 Der Open-Datenschutzcenter ist Mandaten fähig (Team). Dafür muss vor der ersten Nutzung ein Default Team und ein Default Benutzer angelegt werden. Dies ist aktuell nur in der Datenbank über z.B. phpmyAdmin oder Dotrine möglich.
 
-**Default Team id: 1**
-**Default User id: 1**
+* **Default Team id: 1**
+* **Default User id: 1**
+
 Nutzen Sie dafür HeidiSQL oder phpMyAdmin um in jeder Tabelle einen neuen Eintrag zu erstellen. Es handelt sich dabei um die Tabellen Fos_user und Team. Es muss erst das Team angelegt werden und dann der User.
 
 ## 7. Default Daten anlegen
