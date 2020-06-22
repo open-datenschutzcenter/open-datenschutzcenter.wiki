@@ -48,10 +48,14 @@ Default Werte für die TOMs und die Auditfragen
 
 **AuditTomZiele**
 **AuditTomStatus**
+
+
 Default Werte für die Datenweitergabe und Auftragsverarbeitung
 
 **DatenweitergabeGrundlagen**
 **DatenweitergabeStand**
+
+
 Default Werte für das Verzeichnis für Verarbeitungstätigkeiten
 
 **VVTGrundlagen**
