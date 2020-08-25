@@ -60,7 +60,7 @@ __Import Verzeichnisse von Auditfragen:__
 Es ist wichtig, dass die Import Dateien vor dem Import korrekt signiert wurden. Ohne Signatur funktioniert der Import nicht.
 ```
 {
-  "table": Audit
+  "table": "Audit",
   "signature": "empty",
   "author": "Andreas Holzmann - H2 invent",
   "uid": "Unique ID for the import",
