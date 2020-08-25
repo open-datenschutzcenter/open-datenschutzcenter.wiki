@@ -63,6 +63,8 @@ Es ist wichtig, dass die Import Dateien vor dem Import korrekt signiert wurden. 
   "table": Audit
   "signature": "empty",
   "author": "Andreas Holzmann - H2 invent",
+  "uid": "Unique ID for the import",
+  "amount": "number of imports",
   "entry": [
     {
       "nummer": null
