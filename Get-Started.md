@@ -48,6 +48,8 @@ Der Open-Datenschutzcenter ist Mandaten fähig (Team). Dafür muss vor der erste
 
 Nutzen Sie dafür HeidiSQL oder phpMyAdmin um in jeder Tabelle einen neuen Eintrag zu erstellen. Es handelt sich dabei um die Tabellen Fos_user und Team. Es muss erst das Team angelegt werden und dann der User.
 
+Durch die Default User und das Default Team können später Vorlagen und Formulare in weitere Teams übernommen und importiert werden. Daher ist es auch aus Sicherheitsgründen wichtig, den User und das Team mit der id=1 nur für die Default Werte zu nutzen, da sonst alle weiteren Teams darauf zugreifen können.
+
 ## 7. Default Daten anlegen
 Nach dem das Default Team angelegt ist, müssen noch alle möglichen Status, Stand, Ziele und Abteilungen angelegt werden. Der Einfachheit halber wurde hier auch auf HeidiSQL gesetzt. Die Daten müssen daher direkt in die Datenbank eingetragen werden ohne User Interface. Die Standard (Default) Daten dürfen sich auch nicht änder und müssen daher nur einmal für alle Teams angelegt werden.
 
