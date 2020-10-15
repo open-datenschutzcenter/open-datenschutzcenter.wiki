@@ -17,6 +17,11 @@ Erstellen Sie eine leere .env.local Datei im Root Verzeichnis von ODC und kopier
 
 [Zum Beispiel der .env.local](https://github.com/H2-invent/open-datenschutzcenter/wiki/.ENV.LOCAL-Setup#mindesangaben-in-der-envlocal)
 
+Für den Apache Server wird noch eine VirtualHost Config benötigt.
+
+Symfony benötigt die Option FollowSymLinks and the redirect mode.
+[Apache2 VirtualHost Config](https://github.com/H2-invent/open-datenschutzcenter/wiki/Apache-Config-f%C3%BCr-den-Datenschutzcenter)
+
 ## 4. Vendor Dateien mit dem Composer installieren
 Im nächsten Schritt müssen Sie alle Vendor Dateien über den composer installieren
 
