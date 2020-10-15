@@ -19,7 +19,7 @@ Erstellen Sie eine leere .env.local Datei im Root Verzeichnis von ODC und kopier
 
 Für den Apache Server wird noch eine VirtualHost Config benötigt.
 
-Symfony benötigt die Option FollowSymLinks and the redirect mode.
+Symfony benötigt die Option FollowSymLinks and the mod_rewrite aktivert.
 [Apache2 VirtualHost Config](https://github.com/H2-invent/open-datenschutzcenter/wiki/Apache-Config-f%C3%BCr-den-Datenschutzcenter)
 
 ## 4. Vendor Dateien mit dem Composer installieren
