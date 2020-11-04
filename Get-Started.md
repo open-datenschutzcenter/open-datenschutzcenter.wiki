@@ -46,6 +46,7 @@ Der Open-Datenschutzcenter ist Mandaten fähig (Team). Dafür muss vor der erste
 
 * **Default Team id: 1**
 * **Default User id: 1**
+* **Dein Team id: 2**
 
 Nutzen Sie dafür HeidiSQL oder phpMyAdmin um in jeder Tabelle einen neuen Eintrag zu erstellen. Es handelt sich dabei um die Tabellen Fos_user und Team. Es muss erst das Team angelegt werden und dann der User.
 
@@ -77,19 +78,40 @@ Default Werte für das Verzeichnis für Verarbeitungstätigkeiten
 ODC nutzt einen Halite Key für die Verschlüsselung der Datenbank. Starten Sie die erste Verschlüsselung der Datenbank über die Konsole. Die Datenbank kann mit Hilfe des Halite Keys wieder entschlüsselt werden.
 
 Verschlüsseln der Datenbank
-`php bin/console doctrine:encrypt:database`
+````
+php bin/console doctrine:encrypt:database
+````
 
 Entschlüsseln der Datenbank
-`php bin/console doctrine:decrypt:database`
+````
+php bin/console doctrine:decrypt:database
+````
 Wichtig: Verschlüsseln Sie nur einmal die Datenbank und erstellen Sie gegelmäßig Backups der Datenbank und des Halite.Keys. Ohne diesen können Sie die Datenbank nicht mehr lesen.
 
 ## 9. NPM install und NPM run build
 Alle statischen JavaScript Dokumente werden nachträglich heruntergeladen und mit WebPack verarbeitet. Für die Erstellung der CSS und JS Daten wird daher NodeJS auf dem Server benötigt. Der erste Durchlauf von npm install kann lange dauern und den Server zu 100% auslasen.
+````
+npm install
+npm run build
+````
 
 ## 10. Setup Pipeline starten
-Nach dem der Setup abgeschlossen ist, mit dem Befehlt `bash BranchPipeline.sh` die Pipeline starten damit noch fehlende Ordner erstellt und Berechtigungen angepasst werden. Es ist wichtig, dass der Cache und Log Ordner die korrekten Berechtigungen des Apache Benutzers haben, da Symfony in diese Ordner schreiben muss.
+Nach dem der Setup abgeschlossen ist, noch die Pipeline starten damit noch fehlende Ordner erstellt und Berechtigungen angepasst werden. Es ist wichtig, dass der Cache und Log Ordner die korrekten Berechtigungen des Apache Benutzers haben, da Symfony in diese Ordner schreiben muss.
+````
+bash BranchPipeline.sh
+````
 
-## 11. Server Hardening
+## 11. Benutzer anlegen
+Der Default user kann nicht für die Anmeldung im ODC verwendet werden. Daher muss noch erst ein Benutzer über die Konsole erstellt werden. Danach können die weiteren Benutzer im ODC eingeladen werden.
+
+````
+php bin/console fos:user:create
+php bin/console fos:user:enable <username>
+````
+
+Danach musst du dich noch zu dem "Dein Team" über die mySQL Verwaltung hinzufügen. Dafür gehst du in die Tabelle fos_user und dann wählst du bei Team und Admin das entsprechende Team aus.
+
+## 12. Server Hardening
 Es liegt im Ermessen des Betreibers, den Server gegen Hackerangriffe zu schützen.
 
 Nutzen Sie Server in einer private Cloud zu betreiben und die Angriffsvektoren so gering wie möglich zu halten. Setzten Sie eine Server Firewall und einen nginx Load Ballancer für eine bessere Verfügbarkeit ein. Installieren Sie auditd auf den Servern um mögliche Konfigurationsänderungen festhalten zu können. Nutzen Sie Fail2Ban für einen kontrollierteren SSH Zugriff auf den Servern Konfigurieren Sie ssh Key basierten SSH Zugriff
