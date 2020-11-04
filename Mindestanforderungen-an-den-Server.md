@@ -8,3 +8,4 @@ Auf Grund der Composer Abhängigkeiten wird ein Webspace für den Betrieb der We
 * SSL Zertifikat
 * Apache Server
 * MySQL Server
+* NodeJS 12.X für npm install und npm run build
