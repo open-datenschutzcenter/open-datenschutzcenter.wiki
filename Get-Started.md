@@ -17,9 +17,10 @@ Erstellen Sie eine leere .env.local Datei im Root Verzeichnis von ODC und kopier
 
 [Zum Beispiel der .env.local](https://github.com/H2-invent/open-datenschutzcenter/wiki/.ENV.LOCAL-Setup#mindesangaben-in-der-envlocal)
 
+### 3.1. Apache Konfiguration
 Für den Apache Server wird noch eine VirtualHost Config benötigt.
 
-Symfony benötigt die Option FollowSymLinks und mod_rewrite aktivert.
+Symfony benötigt die Option **FollowSymLinks **und **mod_rewrite** aktivert. Natürlich wird auch eine **SSL Verschlüsselung** empfohlen.
 
 [Apache2 VirtualHost Config](https://github.com/H2-invent/open-datenschutzcenter/wiki/Apache-Config-f%C3%BCr-den-Datenschutzcenter)
 
@@ -82,7 +83,11 @@ Entschlüsseln der Datenbank
 `php bin/console doctrine:decrypt:database`
 Wichtig: Verschlüsseln Sie nur einmal die Datenbank und erstellen Sie gegelmäßig Backups der Datenbank und des Halite.Keys. Ohne diesen können Sie die Datenbank nicht mehr lesen.
 
-## 9. Server Hardening
+## 9. Setup Pipeline starten
+
+Nach dem der Setup abgeschlossen ist, mit dem Befehlt `bash BranchPipeline.sh` die Pipeline starten damit noch fehlende Ordner erstellt und Berechtigungen angepasst werden. Es ist wichtig, dass der Cache und Log Ordner die korrekten Berechtigungen des Apache Benutzers haben, da Symfony in diese Ordner schreiben muss.
+
+## 10. Server Hardening
 Es liegt im Ermessen des Betreibers, den Server gegen Hackerangriffe zu schützen.
 
 Nutzen Sie Server in einer private Cloud zu betreiben und die Angriffsvektoren so gering wie möglich zu halten. Setzten Sie eine Server Firewall und einen nginx Load Ballancer für eine bessere Verfügbarkeit ein. Installieren Sie auditd auf den Servern um mögliche Konfigurationsänderungen festhalten zu können. Nutzen Sie Fail2Ban für einen kontrollierteren SSH Zugriff auf den Servern Konfigurieren Sie ssh Key basierten SSH Zugriff
