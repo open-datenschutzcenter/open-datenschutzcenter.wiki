@@ -15,7 +15,7 @@ Legen Sie eine leere SQL Datenbank an.
 ## 3. .env.local anlegen
 Erstellen Sie eine leere .env.local Datei im Root Verzeichnis von ODC und kopieren Sie den Text mit Ihren Anpassungen in das Dokument.
 
-[Zum Beispiel der .env.local](https://github.com/H2-invent/open-datenschutzcenter/wiki/.ENV.LOCAL-Setup#mindesangaben-in-der-envlocal)
+[Zum Beispiel der .env.local aus dem Master Branch](https://github.com/H2-invent/open-datenschutzcenter/blob/master/.env.sample)
 
 ### 3.1. Apache Konfiguration
 Für den Apache Server wird noch eine VirtualHost Config benötigt.
