@@ -83,11 +83,13 @@ Entschlüsseln der Datenbank
 `php bin/console doctrine:decrypt:database`
 Wichtig: Verschlüsseln Sie nur einmal die Datenbank und erstellen Sie gegelmäßig Backups der Datenbank und des Halite.Keys. Ohne diesen können Sie die Datenbank nicht mehr lesen.
 
-## 9. Setup Pipeline starten
+## 9. NPM install und NPM run build
+Alle statischen JavaScript Dokumente werden nachträglich heruntergeladen und mit WebPack verarbeitet. Für die Erstellung der CSS und JS Daten wird daher NodeJS auf dem Server benötigt. Der erste Durchlauf von npm install kann lange dauern und den Server zu 100% auslasen.
 
+## 10. Setup Pipeline starten
 Nach dem der Setup abgeschlossen ist, mit dem Befehlt `bash BranchPipeline.sh` die Pipeline starten damit noch fehlende Ordner erstellt und Berechtigungen angepasst werden. Es ist wichtig, dass der Cache und Log Ordner die korrekten Berechtigungen des Apache Benutzers haben, da Symfony in diese Ordner schreiben muss.
 
-## 10. Server Hardening
+## 11. Server Hardening
 Es liegt im Ermessen des Betreibers, den Server gegen Hackerangriffe zu schützen.
 
 Nutzen Sie Server in einer private Cloud zu betreiben und die Angriffsvektoren so gering wie möglich zu halten. Setzten Sie eine Server Firewall und einen nginx Load Ballancer für eine bessere Verfügbarkeit ein. Installieren Sie auditd auf den Servern um mögliche Konfigurationsänderungen festhalten zu können. Nutzen Sie Fail2Ban für einen kontrollierteren SSH Zugriff auf den Servern Konfigurieren Sie ssh Key basierten SSH Zugriff
