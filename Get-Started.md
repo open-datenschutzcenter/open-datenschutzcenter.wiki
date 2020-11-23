@@ -48,6 +48,8 @@ Der Open-Datenschutzcenter ist Mandaten fähig (Team). Dafür muss vor der erste
 * **Default User id: 1**
 * **Dein Team id: 2**
 
+__Ab Version 2.X ist es nicht mehr notwendig eigene Default Teams und User anzulegen, da hier das Team 'null' als Default genutzt wird.__
+
 Nutzen Sie dafür HeidiSQL oder phpMyAdmin um in jeder Tabelle einen neuen Eintrag zu erstellen. Es handelt sich dabei um die Tabellen Fos_user und Team. Es muss erst das Team angelegt werden und dann der User.
 
 Durch die Default User und das Default Team können später Vorlagen und Formulare in weitere Teams übernommen und importiert werden. Daher ist es auch aus Sicherheitsgründen wichtig, den User und das Team mit der id=1 nur für die Default Werte zu nutzen, da sonst alle weiteren Teams darauf zugreifen können.
@@ -73,6 +75,8 @@ Default Werte für das Verzeichnis für Verarbeitungstätigkeiten
 * **VVTPersonen**
 * **VVTRisiken**
 * **VVTStatus**
+
+__Ab Version 2.X: Default Werte müssen auf das Team 'null' zugeordnet werden, damit diese auch in allen Mandanten korrekt angezeigt werden__
 
 ## 8. Datenbank verschlüsseln
 ODC nutzt einen Halite Key für die Verschlüsselung der Datenbank. Starten Sie die erste Verschlüsselung der Datenbank über die Konsole. Die Datenbank kann mit Hilfe des Halite Keys wieder entschlüsselt werden.
