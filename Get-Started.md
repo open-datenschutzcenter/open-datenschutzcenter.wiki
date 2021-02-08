@@ -41,18 +41,8 @@ php bin/console doctrine:schema:create
 php bin/console doctrine:schema:update --force
 ````
 
-## 6. Default User anlegen
-Der Open-Datenschutzcenter ist Mandaten fähig (Team). Dafür muss vor der ersten Nutzung ein Default Team und ein Default Benutzer angelegt werden. Dies ist aktuell nur in der Datenbank über z.B. phpmyAdmin oder Dotrine möglich.
-
-* **Default Team id: 1**
-* **Default User id: 1**
-* **Dein Team id: 2**
-
-__Ab Version 2.X ist es nicht mehr notwendig eigene Default Teams und User anzulegen, da hier das Team 'null' als Default genutzt wird.__
-
-Nutzen Sie dafür HeidiSQL oder phpMyAdmin um in jeder Tabelle einen neuen Eintrag zu erstellen. Es handelt sich dabei um die Tabellen Fos_user und Team. Es muss erst das Team angelegt werden und dann der User.
-
-Durch die Default User und das Default Team können später Vorlagen und Formulare in weitere Teams übernommen und importiert werden. Daher ist es auch aus Sicherheitsgründen wichtig, den User und das Team mit der id=1 nur für die Default Werte zu nutzen, da sonst alle weiteren Teams darauf zugreifen können.
+## 6. Team anlegen
+Der Open-Datenschutzcenter ist Mandaten fähig (Team). das Anlegen von Teams ist aktuell noch nicht über die Anwendung möglich, sondern kann nur direkt in der Datenbank durchgeführt werden. Dafür muss in der Tabelle Team für jedes Team eine neue Zeile eingeführt werden. Danach können die Benutzer auf diese Teams zugeordnet werden. Auch beim ersten Benutzer muss dies über die Datenbank durchgeführt werden. Der Admin auf dem Team kann dann weitere Benutzer über die Oberfläche hinzufügen.
 
 ## 7. Default Daten anlegen
 Nach dem das Default Team angelegt ist, müssen noch alle möglichen Status, Stand, Ziele und Abteilungen angelegt werden. Der Einfachheit halber wurde hier auch auf HeidiSQL gesetzt. Die Daten müssen daher direkt in die Datenbank eingetragen werden ohne User Interface. Die Standard (Default) Daten dürfen sich auch nicht änder und müssen daher nur einmal für alle Teams angelegt werden.
@@ -106,14 +96,7 @@ bash BranchPipeline.sh
 ````
 
 ## 11. Benutzer anlegen
-Der Default user kann nicht für die Anmeldung im ODC verwendet werden. Daher muss noch erst ein Benutzer über die Konsole erstellt werden. Danach können die weiteren Benutzer im ODC eingeladen werden.
-
-````
-php bin/console fos:user:create
-php bin/console fos:user:enable <username>
-````
-
-Danach musst du dich noch zu dem "Dein Team" über die mySQL Verwaltung hinzufügen. Dafür gehst du in die Tabelle fos_user und dann wählst du bei Team und Admin das entsprechende Team aus.
+Die Benutzer werden über den SSO Provider Verwaltet. Im ODC muss nur das Team angelegt werden und wenn der erste Benutzer eingetragen ist, dieser einem Team als Admin zugeordnet werden. Danach können weitere Admins über die Oberfläche eingeladen werden.
 
 ## 12. Server Hardening
 Es liegt im Ermessen des Betreibers, den Server gegen Hackerangriffe zu schützen.
