@@ -3,7 +3,7 @@ Auf Grund der Composer Abhängigkeiten wird ein Webspace für den Betrieb der We
 **Mindestanforderungen an den Server:**
 * 2 GB RAM
 * 1 v-CDU
-* 30 GB SSH Festplatte
+* 30 GB Festplatte
 * SSH Zugriff
 * SSL Zertifikat
 * Apache Server
