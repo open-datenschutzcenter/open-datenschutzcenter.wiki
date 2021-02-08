@@ -6,8 +6,8 @@ Auf Grund der Composer Abhängigkeiten wird ein Webspace für den Betrieb der We
 * 30 GB Festplatte
 * SSH Zugriff
 * SSL Zertifikat
-* Apache Server
-* MySQL Server
+* Apache2 Server
+* MySQL/MariaDB Server
 * NodeJS 12.X und NPM für npm install und npm run build
 * OAuth2 Server (Ab Version 2.X)
 
