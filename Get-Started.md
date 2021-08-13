@@ -69,14 +69,16 @@ Default Werte für das Verzeichnis für Verarbeitungstätigkeiten
 __Ab Version 2.X: Default Werte müssen auf das Team 'null' zugeordnet werden, damit diese auch in allen Mandanten korrekt angezeigt werden__
 
 ## 8. Datenbank verschlüsseln
-ODC nutzt einen Halite Key für die Verschlüsselung der Datenbank. Starten Sie die erste Verschlüsselung der Datenbank über die Konsole. Die Datenbank kann mit Hilfe des Halite Keys wieder entschlüsselt werden.
+ODC nutzt einen Halite Key für die Verschlüsselung der Datenbank. Legen Sie am Besten bereits vor der Verschlüsselung eine Aufgabe in der Tabelle "tasks" an. Starten Sie die erste Verschlüsselung der Datenbank über die Konsole. Wenn ein Value (z.B. Task) in der Datenbank vorhanden ist, wird automatisch ein .Halite.key erstellt. Wenn noch kein Eintrag in der Datenbank vorhanden ist, der Verschlüsselt werden soll, wird auch kein .Halite.key erstellt. Der Key wird dann bei der ersten Speicherung eines Eintrags in der ODC UI erstellt. Dafür muss jedoch das gesamte Root Verzeichnis des ODCs dem Webserver User (z.B. www-data) besitzen. 
 
-Verschlüsseln der Datenbank
+__Verschlüsseln der Datenbank__
 ````
 php bin/console doctrine:encrypt:database
 ````
 
-Entschlüsseln der Datenbank
+__Entschlüsseln der Datenbank__
+
+Die Datenbank kann mit Hilfe des Halite Keys wieder entschlüsselt werden.
 ````
 php bin/console doctrine:decrypt:database
 ````
