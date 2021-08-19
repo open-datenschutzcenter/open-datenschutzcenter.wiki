@@ -17,6 +17,16 @@ Erstellen Sie eine leere .env.local Datei im Root Verzeichnis von ODC und kopier
 
 [Zum Beispiel der .env.local aus dem Master Branch](https://github.com/H2-invent/open-datenschutzcenter/blob/master/.env.sample)
 
+Die Daten für den KeyCloak Identity Provider müssen vom KeyCloak Server entnommen werden. Um diese Daten zu erhalten, müssen Sie erst einen KeyCloak Server einrichten, einen REALM erstellen und in diesem REALM eine Client Anwendung registrieren. Als Access Type muss Confidential eingestellt werden. Damit erhalten Sie dann eine Client_ID und ein Client Secret.
+```
+###> hwi/oauth-bundle ###
+OAUTH_KEYCLOAK_CLIENT_ID=addHere
+OAUTH_KEYCLOAK_CLIENT_SECRET=addHere
+OAUTH_KEYCLOAK_SERVER=addHere/auth
+OAUTH_KEYCLOAK_REALM=addHere
+###< hwi/oauth-bundle ###
+```
+
 ### 3.1. Apache Konfiguration
 Für den Apache Server wird noch eine VirtualHost Config benötigt.
 
