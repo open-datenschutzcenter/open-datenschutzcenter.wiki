@@ -34,6 +34,14 @@ Symfony benötigt die Option **FollowSymLinks **und **mod_rewrite** aktivert. Na
 
 [Apache2 VirtualHost Config](https://github.com/H2-invent/open-datenschutzcenter/wiki/Apache-Config-f%C3%BCr-den-Datenschutzcenter)
 
+## NPM Assets installieren
+Im nächsten Schritt müssen Sie alle Packages mit Node NPM installiert
+
+Führen Sie dabei den Befehl in der SSH Konsole aus.
+````
+npm install
+````
+
 ## 4. Vendor Dateien mit dem Composer installieren
 Im nächsten Schritt müssen Sie alle Vendor Dateien über den composer installieren
 
