@@ -17,7 +17,7 @@ Zum Testen des Open Datenschutzcenters steht eine fertige Docker-Compose Install
 
 ## Installation
 * Installieren Sie docker und docker-compose auf dem Server
-* Führen Sie bash installDocker.sh aus
+* Führen Sie __bash installDocker.sh__ aus
 
 # Manuell Installieren
 # NGINX und PHP
