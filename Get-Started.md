@@ -104,8 +104,11 @@ npm install
 npm run build
 ````
 
-## Setup Pipeline starten
-Nach dem der Setup abgeschlossen ist, noch die Pipeline starten damit noch fehlende Ordner erstellt und Berechtigungen angepasst werden. Es ist wichtig, dass der Cache und Log Ordner die korrekten Berechtigungen des Apache Benutzers haben, da Symfony in diese Ordner schreiben muss.
+## Berechtigungen in root Ordner anpassen
+Nach dem der Setup muss noch einmal die Berechtigung für den Ordner korrekt gesetzt werden. Je nach Server OS und Webserver müssen unterschiedliche Benutzer eingetragen werden.
 ````
-bash BranchPipeline.sh
+chown -R www-data:www-data </path/to/odc/>
 ````
+
+## Im Keycloak anmelden und erstes Team anlegen
+Wenn kein Team im ODC angelegt ist, wird automatisch beim ersten mal ein first-run Team Angelegt. Der erste Benutzer erhält automatisch die Admin Berechtigungen für dieses Team.
