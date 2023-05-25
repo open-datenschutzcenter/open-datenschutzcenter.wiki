@@ -16,8 +16,8 @@ Legen Sie eine leere SQL Datenbank an.
 Zum Testen des Open Datenschutzcenters steht eine fertige Docker-Compose Installation zur Verfügung.
 
 ## Installation
-* Installieren Sie docker und docker-compose auf dem Server
-* Führen Sie __bash installDocker.sh__ aus
+* Installieren Sie das Open-Datenschutzcenter indem Sie __sudo bash installDockerUbuntu.sh__ bzw. __sudo bash installDockerDebian.sh__ ausführen
+* Falls docker und docker-compose bereits manuell installiert wurden, führen sie __sudo bash installOdcDocker.sh__ ausl
 
 # Manuell Installieren
 # NGINX und PHP
