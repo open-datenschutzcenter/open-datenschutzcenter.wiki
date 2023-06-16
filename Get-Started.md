@@ -1,6 +1,6 @@
 # An alle netten Leute, die gerne E-Mails schreiben
 
-Es handelt sich um eine ganz normale PHP Symfony Anwendung und Keycloak mit keinen Extras. **Debian 11, PHP8.2, MariaDB, Java, Keycloak**
+Es handelt sich um eine ganz normale PHP Symfony Anwendung und Keycloak mit keinen Extras. **Debian 11, PHP8.2, Node 18, MariaDB, Java, Keycloak**
 
 Da wir nicht die Zeit haben kostenlos eine Doku zu erstellen, die sehr viel Zeit benötigt, damit alle einfach dies kostenlos nutzen können gibt es eine Docker Installation. Man muss sich mit Docker und Co auskennen, damit dies geht.
 
