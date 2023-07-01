@@ -14,5 +14,4 @@ Zum Testen des Open Datenschutzcenters steht eine fertige Docker-Compose Install
 
 ## Installation
 * Installieren Sie das Open-Datenschutzcenter indem Sie __sudo bash installDockerUbuntu.sh__ bzw. __sudo bash installDockerDebian.sh__ ausführen
-* Falls docker und docker-compose bereits manuell installiert wurden, führen sie __sudo bash installOdcDocker.sh__ ausl
-
+* Falls docker und docker-compose bereits manuell installiert wurden, führen sie __sudo bash installOdcDocker.sh__ aus. __Wichtig dafür ist, dass Docker und Docker-Compose in der aktuellen Version und nicht aus den Debian bzw. Ubuntu Repositories installiert wurden, da dort immer eine ältere Version installiert wird.__
