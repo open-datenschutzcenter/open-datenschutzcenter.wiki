@@ -1,6 +1,8 @@
 # An alle netten Leute, die gerne E-Mails schreiben
 
-Es handelt sich um eine ganz normale PHP Symfony Anwendung und Keycloak mit keinen Extras. **Debian 11, PHP8.2, Node 16, MariaDB, Java, Keycloak**
+Wir sind immer offen für Verbesserungen und Hinweise zu Fehlern und Problemen bei der Installation. Bei Unterstützung bei der Installation stehen wir gerne mit unserem technischen Know-How als Dienstleitung zur Verfügung.
+
+Beim Open-Datenschutzcenter handelt sich um eine PHP Symfony Anwendung bei der die Benutzerverwaltung vom Keycloak übernommen wird. **Folgende Komponenten werden benötigt: Debian 11, PHP8.2, Node 16, MariaDB 10.5, Java 11-15, Keycloak 14.x-21.x**
 
 Da wir nicht die Zeit haben kostenlos eine Doku zu erstellen, die sehr viel Zeit benötigt, damit alle einfach dies kostenlos nutzen können gibt es eine Docker Installation. Man muss sich mit Docker und Co auskennen, damit dies geht.
 
