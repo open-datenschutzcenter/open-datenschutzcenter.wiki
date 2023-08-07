@@ -7,7 +7,7 @@ Zum Testen des Open Datenschutzcenters steht eine fertige Docker-Compose Install
 * Falls docker und docker-compose bereits manuell installiert wurden, führen sie __sudo bash installOdcDocker.sh__ aus. __Wichtig dafür ist, dass Docker und Docker-Compose in der aktuellen Version und nicht aus den Debian bzw. Ubuntu Repositories installiert wurden, da dort immer eine ältere Version installiert wird.__
 
 ### Lokale Installation ohne LetsEncrypt
-Für eine lokale Installation kann kein Zertifikat von LetsEncrypt angefordert werden. Zudem fehlen externe DNS Einträge für die Container. Daher haben wir extra eine docker-compose erstellt, die ohne diese zwei Abhängigkeiten auskommt.
+Für eine lokale Installation kann kein Zertifikat von LetsEncrypt angefordert werden. Zudem fehlen externe DNS Einträge für die Container. Daher haben wir extra eine docker-compose erstellt, die ohne diese zwei Abhängigkeiten auskommt. Es geht leider nicht eine lokale Installation mit https durchzuführen, da der Keycloak und Symfony (PHP) nicht mit Self-Signed Zertifikaten umgehen kann und es daher zu einem 500er Fehler beim Anmelden kommt.
 * Bei der Frage ENVIRONEMENT "**dev**" eingeben
 * Beim Protokoll "**http**" eingeben
 
