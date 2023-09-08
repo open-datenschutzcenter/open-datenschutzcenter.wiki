@@ -15,3 +15,8 @@ Für eine lokale Installation kann kein Zertifikat von LetsEncrypt angefordert w
 Da die zertifiakte von LetsEncrypt kommen, müssen bereits die DNS Einstellungen vorhanden sein, und der ODC und Keycloak bereits darüber erreichbar sein.
 * Bei der Frage ENVIRONEMENT "**prod**" eingeben
 * Beim Protokoll "**https**" eingeben
+
+### Troubleshooting
+#### Keycloak gibt Zertifikatsfehler aus
+Installation löschen mit `docker-compose down -v` und nochmal die installation starten mit `bash installOdcDOcker.sh` erneut starten.
+Wichtig es muss ein SMTP Server eingegeben werden.
