@@ -1,11 +1,5 @@
 # Installation of Open Datenschutzcenter
-This guide describes the steps to install the Open Datenschutzcenter using Docker and Docker-Compose.
-
-The easiest way to install the ODC is by using the pre-configured Dockerimages and the provided config files.
-
-The Dockerfile will setup the Application together with a __Treafik Load Balancer__, __MySQL Database__, and __Keycloak__
-
-Please perform the following steps as the root user.
+This guide describes the steps to install the Open Datenschutzcenter using Docker and Docker-Compose. The easiest way to install the ODC is by using the pre-configured Dockerimages and the provided config files. The Composer will setup the Application together with a __Treafik Load Balancer__, __MySQL Database__, and __Keycloak__. Please perform the following steps as the root user.
 ```sh
 su root
 ```
