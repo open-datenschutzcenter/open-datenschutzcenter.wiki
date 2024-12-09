@@ -11,17 +11,24 @@ Use the root user to setup docker and the Open Datenschutzcenter
 su root
 ```
 
-First, you need to install Docker and Docker-Compose in the latest version.
-This script will configure an apt repository and install docker and docker-compose.
+First, this code will configure an apt repository and install docker and docker-compose. You need to install Docker and Docker-Compose in the latest version.
 ```sh
-wget https://git.h2-invent.com/Meetling/Docker-Compose/raw/branch/main/installDocker.sh && bash installDocker.sh
+wget https://git.h2-invent.com/Meetling/Docker-Compose/raw/branch/main/installDocker.sh 
+bash installDocker.sh
 rm installDocker.sh
 ```
 
-The next snipped will setup the configs for docker-compose and deploys the container
+Second, this code will setup the configs for docker-compose and deploys the container
 ```sh
-wget https://git.h2-invent.com/Datenschutzcenter/Docker-Compose/raw/branch/main/setup.sh && bash setup.sh && rm setup.sh
-cd /opt/odc && docker-compose up -d
+wget https://git.h2-invent.com/Datenschutzcenter/Docker-Compose/raw/branch/main/setup.sh
+bash setup.sh
+rm setup.sh
+```
+
+Third, this code will move you into the config directory and compose the container
+```sh
+cd /opt/odc
+docker-compose up -d
 ```
 
 
