@@ -1,12 +1,11 @@
-# Docker Compose Installation of the Open Datenschutzcenter
+# Installation of Open Datenschutzcenter
+This guide describes the steps to install the Open Datenschutzcenter using Docker and Docker-Compose.
 
 The easiest way to install the ODC is by using the pre-configured Dockerimages and the provided config files.
+
 The Dockerfile will setup the Application together with a __Treafik Load Balancer__, __MySQL Database__, and __Keycloak__
 
-The Repo for the Docker-Compose Configuration can be found here: [Docker-Compose Repo](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose)
-
-## Installation of Open Datenschutzcenter
-This guide describes the steps to install the Open Datenschutzcenter using Docker and Docker-Compose. Please perform the following steps as the root user.
+Please perform the following steps as the root user.
 ```sh
 su root
 ```
@@ -39,7 +38,7 @@ To access the Open Datenschutzcenter, you need to adjust your DNS settings or th
 127.0.0.1       dev.domain.de
 ```
 ### Conclusion
-After completing these steps, you should be able to access and use the Open Datenschutzcenter. If you have any questions or issues, please consult the official documentation or contact support.
+After completing these steps, you should be able to access and use the Open Datenschutzcenter. If you have any questions or issues, please consult the official documentation or contact support. The Repo for the Docker-Compose Configuration can be found here: [Docker-Compose Repo](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose)
 
 
 # External Load Balancer
