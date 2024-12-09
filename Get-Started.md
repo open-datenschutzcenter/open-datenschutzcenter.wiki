@@ -52,6 +52,8 @@ To add additional custom environment variables, you can add a file .env.custom a
 This file will not be changed from the setup script and will be used inside all containers to overwrite the existing .env and .env.local.
 All environment variables can be found inside the Git Repository: [Open Datenschutzcenter](https://github.com/H2-invent/open-datenschutzcenter/blob/master/.env)
 ```sh
+# cat .env.custom
+
 MAILER_DSN='smtps://<username>:<password>@<smtpHost>:<smtpPort>'
 registerEmailAdress=register@local.local
 registerEmailName=Datenschutzcenter
