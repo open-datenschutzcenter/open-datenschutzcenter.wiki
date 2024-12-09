@@ -41,7 +41,7 @@ Fourth, you must setup your DNS or local Hosts file to point the Domain to your 
 To use an external Load Balancer, you can use the following Docker-Compose file which configures the Containers to use Host Ports, so you can use the published ports in the Upstream Config of e.g. NGINX or HaProxy
 * [docker-compose.cluster.yml](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose/src/branch/main/.docker-compose.cluster.yml)
 
-## Working directory
+## Configuration directory
 The setup script will clone and add files into the directory /opt/odc.
 
 You can run the composer command inside this directory again to update the containers or check the variables which are used to setup the containers.
@@ -55,7 +55,7 @@ Following Files are important and have been changed and setup with the script:
 * docker-compose.yml
 
 
-## Add additional custom configs
+## Custom Configuration
 
 To add additional custom environment variables, you can add a file .env.custom and add your variables there.
 This file will not be changed from the setup script and will be used inside all containers to overwrite the existing .env and .env.local.
