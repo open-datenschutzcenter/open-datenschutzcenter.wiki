@@ -31,6 +31,12 @@ cd /opt/odc
 docker-compose up -d
 ```
 
+Fourth, you must setup your DNS or local Hosts file to point the Domain to your server. You can use your DNS Server to add the URL for the Open Datenschutzcenter or add your DNS entry in the local computer, server
+```sh
+# /etc/hosts
+127.0.0.1       dev.domain.de
+```
+
 ## External Load Balancer
 To use an external Load Balancer, you can use the following Docker-Compose file which configures the Containers to use Host Ports, so you can use the published ports in the Upstream Config of e.g. NGINX or HaProxy
 * [docker-compose.cluster.yml](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose/src/branch/main/.docker-compose.cluster.yml)
