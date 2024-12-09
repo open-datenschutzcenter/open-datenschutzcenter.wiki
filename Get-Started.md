@@ -2,6 +2,7 @@
 This guide describes the steps to install the Open Datenschutzcenter using Docker and Docker-Compose. The easiest way to install the ODC is by using the pre-configured Dockerimages and the provided config files. The Composer will setup the Application together with a __Treafik Load Balancer__, __MySQL Database__, and __Keycloak__. Please perform the following steps as the root user.
 ```sh
 su root
+cd /tmp
 ```
 ### Step 1: Install Docker and Docker-Compose
 First, you need to configure an APT repository and install Docker and Docker-Compose in the latest version.
