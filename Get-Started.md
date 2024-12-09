@@ -32,8 +32,13 @@ To access the Open Datenschutzcenter, you need to adjust your DNS settings or th
 # /etc/hosts
 127.0.0.1       dev.domain.de
 ```
+
+### Step 5: Add a Keycloak User for your management
+After completing these steps, you should be able to access the application with a Browser. On the login screen of the application, you can click "Register" and fill out the form. After the confirmation of the user, you get redirected to the ODC application to create your first team.
+
+
 ### Conclusion
-After completing these steps, you should be able to access and use the Open Datenschutzcenter. If you have any questions or issues, please consult the official documentation or contact support. The Repo for the Docker-Compose Configuration can be found here: [Docker-Compose Repo](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose)
+After completing these steps, you should be able to access and use the Open Datenschutzcenter by access the selected domain in the Browser. If you have any questions or issues, please consult the official documentation or contact support. The Repo for the Docker-Compose Configuration can be found here: [Docker-Compose Repo](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose)
 
 
 # External Load Balancer
