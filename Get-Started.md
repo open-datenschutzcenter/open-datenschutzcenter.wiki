@@ -6,42 +6,48 @@ The Dockerfile will setup the Application together with a __Treafik Load Balance
 The Repo for the Docker-Compose Configuration can be found here: [Docker-Compose Repo](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose)
 
 ## Installation of Open Datenschutzcenter
-Use the root user to setup docker and the Open Datenschutzcenter
+This guide describes the steps to install the Open Datenschutzcenter using Docker and Docker-Compose. Please perform the following steps as the root user.
 ```sh
 su root
 ```
-
-First, this code will configure an apt repository and install docker and docker-compose. You need to install Docker and Docker-Compose in the latest version.
+### Step 1: Install Docker and Docker-Compose
+First, you need to configure an APT repository and install Docker and Docker-Compose in the latest version.
 ```sh
 wget https://git.h2-invent.com/Meetling/Docker-Compose/raw/branch/main/installDocker.sh 
 bash installDocker.sh
 rm installDocker.sh
 ```
-
-Second, this code will setup the configs for docker-compose and deploys the container
+### Step 2: Set up the configuration for Docker-Compose
+Next, set up the configurations for Docker-Compose and deploy the container.
 ```sh
 wget https://git.h2-invent.com/Datenschutzcenter/Docker-Compose/raw/branch/main/setup.sh
 bash setup.sh
 rm setup.sh
 ```
 
-Third, this code will move you into the config directory and compose the container
+### Step 3: Change to the configuration directory and start the container
+Now, change to the configuration directory and start the Docker container.
 ```sh
 cd /opt/odc
 docker-compose up -d
 ```
 
-Fourth, you must setup your DNS or local Hosts file to point the Domain to your server. You can use your DNS Server to add the URL for the Open Datenschutzcenter or add your DNS entry in the local computer, server
+### Step 4: Set up DNS or local hosts file
+To access the Open Datenschutzcenter, you need to adjust your DNS settings or the local hosts file to point the domain to your server. You can use your DNS server to add the URL for the Open Datenschutzcenter or add your DNS entry in the local file on your computer or server.
 ```sh
 # /etc/hosts
 127.0.0.1       dev.domain.de
 ```
+### Conclusion
+After completing these steps, you should be able to access and use the Open Datenschutzcenter. If you have any questions or issues, please consult the official documentation or contact support.
 
-## External Load Balancer
+
+# External Load Balancer
 To use an external Load Balancer, you can use the following Docker-Compose file which configures the Containers to use Host Ports, so you can use the published ports in the Upstream Config of e.g. NGINX or HaProxy
 * [docker-compose.cluster.yml](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose/src/branch/main/.docker-compose.cluster.yml)
 
-## Configuration directory
+
+# Configuration directory
 The setup script will clone and add files into the directory /opt/odc.
 
 You can run the composer command inside this directory again to update the containers or check the variables which are used to setup the containers.
