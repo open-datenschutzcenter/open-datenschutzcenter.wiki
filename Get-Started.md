@@ -1,23 +1,61 @@
+# Docker Compose Installation of the Open Datenschutzcenter
 
-# Installation
-Zum Testen des Open Datenschutzcenters steht eine fertige Docker-Compose Installation zur Verfügung.
+The easiest way to install the ODC is by using the pre-configured Dockerimages and the provided config files.
+The Dockerfile will setup the Application together with a __Treafik Load Balancer__, __MySQL Database__, and __Keycloak__
 
-## Installation
-* Klonen des Repos `git clone https://github.com/H2-invent/open-datenschutzcenter.git`
-* Installieren Sie das Open-Datenschutzcenter indem Sie `sudo bash installDockerUbuntu.sh` bzw. `sudo bash installDockerDebian.sh` ausführen
-* Falls docker und docker-compose bereits manuell installiert wurden, führen sie `sudo bash installOdcDocker.sh` aus. __Wichtig dafür ist, dass Docker und Docker-Compose in der aktuellen Version und nicht aus den Debian bzw. Ubuntu Repositories installiert wurden, da dort immer eine ältere Version installiert wird.__
+## Installation of Open Datenschutzcenter
+Use the root user to setup docker and the Open Datenschutzcenter
+```sh
+su root
+```
 
-### Lokale Installation ohne LetsEncrypt
-Für eine lokale Installation kann kein Zertifikat von LetsEncrypt angefordert werden. Zudem fehlen externe DNS Einträge für die Container. Daher haben wir extra eine docker-compose erstellt, die ohne diese zwei Abhängigkeiten auskommt. Es geht leider nicht eine lokale Installation mit https durchzuführen, da der Keycloak und Symfony (PHP) nicht mit Self-Signed Zertifikaten umgehen kann und es daher zu einem 500er Fehler beim Anmelden kommt.
-* Bei der Frage ENVIRONEMENT "**dev**" eingeben
-* Beim Protokoll "**http**" eingeben
+First, you need to install Docker and Docker-Compose in the latest version.
+This script will configure an apt repository and install docker and docker-compose.
+```sh
+wget https://git.h2-invent.com/Meetling/Docker-Compose/raw/branch/main/installDocker.sh && bash installDocker.sh
+rm installDocker.sh
+```
 
-### Installation extern Erreichbar
-Da die zertifiakte von LetsEncrypt kommen, müssen bereits die DNS Einstellungen vorhanden sein, und der ODC und Keycloak bereits darüber erreichbar sein.
-* Bei der Frage ENVIRONEMENT "**prod**" eingeben
-* Beim Protokoll "**https**" eingeben
+The next snipped will setup the configs for docker-compose and deploys the container
+```sh
+wget https://git.h2-invent.com/Datenschutzcenter/Docker-Compose/raw/branch/main/setup.sh && bash setup.sh && rm setup.sh
+cd /opt/odc && docker-compose up -d
+```
 
-### Troubleshooting
-#### Keycloak gibt Zertifikatsfehler aus
-Installation löschen mit `docker-compose down -v` und nochmal die installation starten mit `bash installOdcDOcker.sh` erneut starten.
-Wichtig es muss ein SMTP Server eingegeben werden.
+
+## Working directory
+The setup script will clone and add files into the directory /opt/odc.
+
+You can run the composer command inside this directory again to update the containers or check the variables which are used to setup the containers.
+
+```sh
+cd /opt/odc
+```
+Following Files are important and have been changed and setup with the script:
+* .env.local
+* docker.config
+* docker-compose.yml
+
+
+## Add additional custom configs
+
+To add additional custom environment variables, you can add a file .env.custom and add your variables there.
+This file will not be changed from the setup script and will be used inside all containers to overwrite the existing .env and .env.local.
+All environment variables can be found inside the Git Repository: [Open Datenschutzcenter](https://github.com/H2-invent/open-datenschutzcenter/blob/master/.env)
+```sh
+MAILER_DSN='smtps://<username>:<password>@<smtpHost>:<smtpPort>'
+registerEmailAdress=register@local.local
+registerEmailName=Datenschutzcenter
+defaultEmailAdress=test@test.com
+defaultEmailName=test
+AKADEMIE_EMAIL=akademie@lokal.lokal
+DEFAULT_EMAIL=notification@lokal.lokal
+DEV_EMAIL=dev@lokal.lokal
+SUPPORT_MAIL=support@lokal.lokal
+
+imprint=https://h2-invent.com/imprint
+dataPrivacy=https://h2-invent.com/gdpr
+superAdminRole=odc-super-admin
+
+CRON_TOKEN=token
+```
