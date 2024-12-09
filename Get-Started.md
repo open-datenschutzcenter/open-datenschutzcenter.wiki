@@ -31,6 +31,9 @@ cd /opt/odc
 docker-compose up -d
 ```
 
+## External Load Balancer
+To use an external Load Balancer, you can use the following Docker-Compose file which configures the Containers to use Host Ports, so you can use the published ports in the Upstream Config of e.g. NGINX or HaProxy
+* [docker-compose.cluster.yml](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose/src/branch/main/.docker-compose.cluster.yml)
 
 ## Working directory
 The setup script will clone and add files into the directory /opt/odc.
