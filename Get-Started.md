@@ -3,6 +3,8 @@
 The easiest way to install the ODC is by using the pre-configured Dockerimages and the provided config files.
 The Dockerfile will setup the Application together with a __Treafik Load Balancer__, __MySQL Database__, and __Keycloak__
 
+The Repo for the Docker-Compose Configuration can be found here: [Docker-Compose Repo](https://git.h2-invent.com/Datenschutzcenter/Docker-Compose)
+
 ## Installation of Open Datenschutzcenter
 Use the root user to setup docker and the Open Datenschutzcenter
 ```sh
